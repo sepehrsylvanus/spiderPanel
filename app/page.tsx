@@ -2,6 +2,7 @@
 "use client";
 
 import NavbarScrollBlur from "./components/NavbarScrollBlur";
+import ServicesDropdown from "./components/ServicesDropdown";
 
 export default function Home() {
   return (
@@ -254,7 +255,8 @@ export default function Home() {
                 </div>
                 <div className="col text-center">
                   <ul className="header-menu">
-                    <li className="hm-item hm-services-item">
+                    <ServicesDropdown />
+                    <li className="hidden hm-item hm-services-item">
                       <a href="javascript:void(0);" className="hm-link">
                         <span>Services</span>
                         <i className="fas fa-angle-down" />
@@ -1228,37 +1230,12 @@ export default function Home() {
                     <li className="nav-item" role="presentation">
                       <a
                         className="nav-link active"
-                        id="videoreview-tab"
-                        data-toggle="tab"
-                        href="#videoreview"
-                        role="tab"
-                        aria-controls="videoreview"
-                        aria-selected="true"
-                      >
-                        <svg
-                          xmlns="http://www.w3.org/2000/svg"
-                          width={20}
-                          height={20}
-                          viewBox="0 0 20 20"
-                          fill="currentColor"
-                        >
-                          <path
-                            fill="currentColor"
-                            d="M19 15V5c0-1.1-.9-2-2-2H4c-1.1 0-2 .9-2 2v10c0 1.1.9 2 2 2h13c1.1 0 2-.9 2-2zM8 14V6l6 4z"
-                          />
-                        </svg>
-                        <span>Video Reviews</span>
-                      </a>
-                    </li>
-                    <li className="nav-item" role="presentation">
-                      <a
-                        className="nav-link"
                         id="customerreview-tab"
                         data-toggle="tab"
                         href="#customerreview"
                         role="tab"
                         aria-controls="customerreview"
-                        aria-selected="false"
+                        aria-selected="true"
                       >
                         <svg
                           xmlns="http://www.w3.org/2000/svg"
@@ -1275,36 +1252,12 @@ export default function Home() {
                         <span>Customer Reviews</span>
                       </a>
                     </li>
-                    <li className="nav-item" role="presentation">
-                      <a
-                        className="nav-link"
-                        id="platformreview-tab"
-                        data-toggle="tab"
-                        href="#platformreview"
-                        role="tab"
-                        aria-controls="platformreview"
-                        aria-selected="false"
-                      >
-                        <svg
-                          xmlns="http://www.w3.org/2000/svg"
-                          width={20}
-                          height={20}
-                          viewBox="0 0 20 20"
-                        >
-                          <path
-                            fill="currentColor"
-                            d="M10.898 2.9a1 1 0 0 0-1.794 0l-1.93 3.91l-4.317.628a1 1 0 0 0-.554 1.706l3.124 3.044l-.738 4.3a1 1 0 0 0 1.451 1.054l3.05-1.604a5.5 5.5 0 0 1 7.96-6.259l.549-.535a1 1 0 0 0-.554-1.706l-4.317-.627l-1.93-3.912ZM19 14.5a4.5 4.5 0 1 1-9 0a4.5 4.5 0 0 1 9 0Zm-2.146-1.854a.5.5 0 0 0-.708 0L13.5 15.293l-.646-.647a.5.5 0 0 0-.708.708l1 1a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0 0-.708Z"
-                          />
-                        </svg>
-                        <span>Platform Reviews</span>
-                      </a>
-                    </li>
                   </ul>
                 </div>
                 <div className="mtp-srv-content">
                   <div className="tab-content" id="tabReview">
                     <div
-                      className="tab-pane fade show active"
+                      className="hidden"
                       id="videoreview"
                       role="tabpanel"
                       aria-labelledby="videoreview-tab"
@@ -1963,7 +1916,7 @@ export default function Home() {
                       </div>
                     </div>
                     <div
-                      className="tab-pane fade"
+                      className="tab-pane fade show active"
                       id="customerreview"
                       role="tabpanel"
                       aria-labelledby="customerreview-tab"
@@ -2752,7 +2705,7 @@ export default function Home() {
                       </div>
                     </div>
                     <div
-                      className="tab-pane fade"
+                      className="hidden"
                       id="platformreview"
                       role="tabpanel"
                       aria-labelledby="platformreview-tab"
@@ -5653,117 +5606,6 @@ export default function Home() {
               </div>
             </div>
             <div className="glow" />
-          </section>
-          <section className="mtp-case">
-            <div className="case-box-container">
-              <div className="swiper timeline-swiper">
-                <div className="swiper-wrapper">
-                  <div className="swiper-slide case-box">
-                    <div className="text">
-                      <strong className="orders-counts" />
-                      <p>Order completed</p>
-                      <i className="far fa-info-circle casetip" />
-                      <span className="casetip-text">
-                        Number of all our successfully delivered orders
-                      </span>
-                    </div>
-                  </div>
-                  <div className="swiper-slide case-box">
-                    <div className="text">
-                      <strong>0.07 Sec</strong>
-                      <p>An order is placed every</p>
-                      <i className="far fa-info-circle casetip" />
-                      <span className="casetip-text">
-                        An order appear on our site on average in seconds
-                      </span>
-                    </div>
-                  </div>
-                  <div className="swiper-slide case-box">
-                    <div className="text">
-                      <strong className="counts"> </strong>
-                      <p>User used our panel</p>
-                      <i className="far fa-info-circle casetip" />
-                      <span className="casetip-text">
-                        The number of users who have chosen us to date.
-                      </span>
-                    </div>
-                  </div>
-                  <div className="swiper-slide case-box">
-                    <div className="text">
-                      <strong>121.501.390</strong>
-                      <p>Likes delivered</p>
-                      <i className="far fa-info-circle casetip" />
-                      <span className="casetip-text">
-                        This is the total number of likes we have delivered
-                        across all platforms to date
-                      </span>
-                    </div>
-                  </div>
-                  <div className="swiper-slide case-box">
-                    <div className="text">
-                      <strong>$0.01/1K</strong>
-                      <p>Prices starting from</p>
-                      <i className="far fa-info-circle casetip" />
-                      <span className="casetip-text">
-                        Our prices are the most affordable and fair for
-                        everyone.
-                      </span>
-                    </div>
-                  </div>
-                  <div className="swiper-slide case-box">
-                    <div className="text">
-                      <strong>5904</strong>
-                      <p>Total Services</p>
-                      <i className="far fa-info-circle casetip" />
-                      <span className="casetip-text">
-                        We offer you the most suitable and high-quality
-                        services.
-                      </span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div className="mtp-case-bg">
-              <svg
-                width={220}
-                height={406}
-                viewBox="0 0 220 406"
-                fill="none"
-                xmlns="http://www.w3.org/2000/svg"
-                style={{ top: "-120%" }}
-              >
-                <g opacity="0.5">
-                  <path
-                    d="M157.653 108.937H218.962L61.3093 299.294H0L157.653 108.937Z"
-                    fill="#3be395"
-                  />
-                  <path
-                    d="M157.833 215.643H219.142L61.4897 406H0.180431L157.833 215.643Z"
-                    fill="#3be395"
-                  />
-                </g>
-              </svg>
-              <svg
-                width={220}
-                height={406}
-                viewBox="0 0 220 406"
-                fill="none"
-                xmlns="http://www.w3.org/2000/svg"
-                style={{ bottom: "-120%" }}
-              >
-                <g opacity="0.5">
-                  <path
-                    d="M157.653 108.937H218.962L61.3093 299.294H0L157.653 108.937Z"
-                    fill="#3be395"
-                  />
-                  <path
-                    d="M157.653 0H218.962L61.3093 190.357H0L157.653 0Z"
-                    fill="#3be395"
-                  />
-                </g>
-              </svg>
-            </div>
           </section>
           <section className="mtp-advantages mtp-margin">
             <div className="container">
